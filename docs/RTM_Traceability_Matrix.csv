@@ -1,0 +1,3 @@
+ReqID,Description,Priority,UATCase,Status
+PMS-FR-01,"Synchronize room availability deltas to OTA channels within 15 seconds",High,UAT-PM-01,Baseline Approved
+PMS-FR-02,"Generate automated Night Audit balance report with zero unposted folio charges",Critical,UAT-PM-04,Baseline Approved
